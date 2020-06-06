@@ -1,5 +1,4 @@
 _OpenStreetMap_ has three types of [elements](https://wiki.openstreetmap.org/wiki/Elements#Way) on its database:
--
 * Nodes: points in space located with coordinates.
 * Ways: point's connection with a common meaning.
 * Relation: establishes a relationship between other elements.
