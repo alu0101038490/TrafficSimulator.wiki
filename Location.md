@@ -1,0 +1,1 @@
+This feature take advantage of areas. Given a name (typically a city, an island or a country) the application can select all the elements inside it. Thanks to the implementation the name of an area can be typed in different ways. For example, _La Orotava_, _Orotava_ and _orotava_ would make reference to the same area.
