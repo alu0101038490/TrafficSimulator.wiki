@@ -1,1 +1,0 @@
-[Next]({{entry.previous}}) | {{entry.next}}
