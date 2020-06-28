@@ -1,1 +1,0 @@
-Each _OpenStreetMap_ has a unique identifier (ID). In the best case this option won't be used, but maybe it's the easiest and fastest way of selecting a few roads. There is no quantity limit. When clicking the '**+**' button a new input field will be added.
