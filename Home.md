@@ -1,4 +1,4 @@
-## Welcome to the TrafficSimulator wiki!
+## Welcome to Python OpenStreetMap wiki!
 
 *Python OpenStreetMap* is an application to select roads from a map in order to make a traffic simulation with them. It works with *Overpass API* and its language *Overpass QL*, which can be written manually. However, POSM is created for users who don't know anything about it. What they have to know is how the roads are stored in *OpenStreetMap*.
 
